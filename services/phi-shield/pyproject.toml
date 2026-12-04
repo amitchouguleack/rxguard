@@ -10,7 +10,7 @@ description = "RxGuard de-identification, terminology normalization, and access-
 requires-python = ">=3.12,<3.13"
 dependencies = [
   "fastapi==0.141.1",
-  "uvicorn[standard]==0.54.0",
+  "uvicorn[standard]==0.55.0",
   "pydantic==2.13.5",
 ]
 
